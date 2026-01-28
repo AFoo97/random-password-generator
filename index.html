@@ -13,12 +13,41 @@
             <span>random password</span>
         </h1>
         <p>Never use an insecure password again.</p>
+        
+        <div class="controls">
+            <label>
+                Length: <span id="length-value">15</span>
+            </label>
+            <input
+                type="range"
+                id="length-slider"
+                min="8"
+                max="15"
+                value="15"
+            />
+
+            <div class="toggles">
+                <button id="numbers-toggle" class="toggle active">
+                    Numbers
+                </button>
+                <button id="symbols-toggle" class="toggle active">
+                    Symbols
+                </button>
+            </div>
+        </div>
 
         <button id="generate-btn">Generate passwords</button>
 
         <div class="passwords">
-            <div id="password-one" class="password-box"></div>
-            <div id="password-two" class="password-box"></div>
+            <div class="password-wrapper">
+                <div id="password-one" class="password-box"></div>
+                <button class="copy-btn" data-target="password-one">Copy</button>
+            </div>
+
+            <div class="password-wrapper">
+                <div id="password-two" class="password-box"></div>
+                <button class="copy-btn" data-target="password-two">Copy</button>
+            </div>
         </div>
     </div>
 

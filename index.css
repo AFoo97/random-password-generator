@@ -4,22 +4,20 @@
 
 body {
     margin: 0;
-    font-family: Karla, sans-serif;
+    font-family: Inter, sans-serif;
     background-color: #1f2937;
     color: #ffffff;
 }
 
 .container {
-    max-width: 400px;
-    margin: 100px auto;
+    max-width: 420px;
+    margin: 80px auto;
     padding: 40px;
-    background-color: #1f2937;
 }
 
 h1 {
     font-size: 40px;
     line-height: 1.1;
-    margin-bottom: 10px;
 }
 
 h1 span {
@@ -28,22 +26,52 @@ h1 span {
 
 p {
     color: #d5d4d8;
-    margin-bottom: 30px;
+    margin-bottom: 25px;
 }
 
-button {
+.controls {
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+}
+
+input[type="range"] {
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.toggles {
+    display: flex;
+    gap: 10px;
+}
+
+.toggle {
+    flex: 1;
+    background-color: #273549;
+    color: #ffffff;
+    border: none;
+    padding: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.toggle.active {
+    background-color: #10b981;
+}
+
+#generate-btn {
+    width: 100%;
     background-color: #10b981;
     border: none;
     color: #ffffff;
-    padding: 12px 18px;
+    padding: 12px;
     border-radius: 6px;
     font-size: 16px;
     cursor: pointer;
-    margin-bottom: 35px;
-}
-
-button:hover {
-    background-color: #059669;
+    margin-bottom: 30px;
 }
 
 .passwords {
@@ -51,14 +79,31 @@ button:hover {
     gap: 15px;
 }
 
+.password-wrapper {
+    width: 100%;
+}
+
 .password-box {
     background-color: #273549;
     color: #4adf86;
     padding: 12px;
     border-radius: 6px;
-    width: 100%;
     text-align: center;
     font-family: monospace;
-    font-size: 14px;
     min-height: 40px;
+    margin-bottom: 6px;
+}
+
+.copy-btn {
+    width: 100%;
+    background-color: #374151;
+    border: none;
+    color: #9ca3af;
+    padding: 6px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.copy-btn:hover {
+    color: #ffffff;
 }
